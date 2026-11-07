@@ -8,7 +8,7 @@ X-WR-TIMEZONE:America/Denver
 X-WR-CALDESC:Automatically updated Fort Lewis College football schedule
 BEGIN:VEVENT
 UID:vcal_7118-goskyhawks.com
-DTSTAMP:20261104T194404Z
+DTSTAMP:20261107T174418Z
 DTSTART:20261018T000000Z
 DTEND:20261018T030000Z
 LOCATION:Gunnison\, Colo., Mojo Field at Mountaineer Bowl at The Rady Family Sports Complex 
@@ -19,7 +19,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7119-goskyhawks.com
-DTSTAMP:20261104T194404Z
+DTSTAMP:20261107T174418Z
 DTSTART:20261024T180000Z
 DTEND:20261024T210000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -30,7 +30,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7120-goskyhawks.com
-DTSTAMP:20261104T194404Z
+DTSTAMP:20261107T174418Z
 DTSTART:20261031T190000Z
 DTEND:20261031T220000Z
 LOCATION:Chadron\, Neb., Elliott Field at Don Beebe Stadium
@@ -41,7 +41,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7121-goskyhawks.com
-DTSTAMP:20261104T194404Z
+DTSTAMP:20261107T174418Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -52,68 +52,13 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7122-goskyhawks.com
-DTSTAMP:20261104T194404Z
+DTSTAMP:20261107T174418Z
 DTSTART:20261114T210000Z
 DTEND:20261115T000000Z
 LOCATION:Alamosa\, Colo., Rex Field
 SUMMARY:Fort Lewis College Football at Adams State University - Clash for the Pass Rivalry Game!
 DESCRIPTION:Fort Lewis College Football at Adams State University - Clash for the Pass Rivalry Game!\nStreaming Video: https://www.rmacnetwork.com/flcskyhawks/\nTickets: https://fan.hudl.com/usa/co/alamosa/organization/22316/adams-state/tickets#%23%23\n
 URL:https://goskyhawks.com/calendar.aspx?game_id=7122&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
-UID:vcal_7123-goskyhawks.com
-DTSTAMP:20261104T194404Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-LOCATION:Campus Site of Higher Seed
-SUMMARY:Fort Lewis College Football vs NCAA Division II Football Championship 
-DESCRIPTION:Fort Lewis College Football vs NCAA Division II Football Championship \n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7123&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
-UID:vcal_7124-goskyhawks.com
-DTSTAMP:20261104T194404Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-LOCATION:Campus Site of Higher Seed
-SUMMARY:Fort Lewis College Football vs NCAA Division II Football Championship 
-DESCRIPTION:Fort Lewis College Football vs NCAA Division II Football Championship \n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7124&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
-UID:vcal_7125-goskyhawks.com
-DTSTAMP:20261104T194404Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-LOCATION:Campus Site of Higher Seed
-SUMMARY:Fort Lewis College Football vs NCAA Division II Football Championship 
-DESCRIPTION:Fort Lewis College Football vs NCAA Division II Football Championship \n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7125&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
-UID:vcal_7126-goskyhawks.com
-DTSTAMP:20261104T194404Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-LOCATION:Campus Site of Higher Seed
-SUMMARY:Fort Lewis College Football vs NCAA Division II Football Championship 
-DESCRIPTION:Fort Lewis College Football vs NCAA Division II Football Championship \n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7126&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
-UID:vcal_7127-goskyhawks.com
-DTSTAMP:20261104T194404Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:McKinney\, Texas, McKinney ISD Stadium
-SUMMARY:Fort Lewis College Football vs NCAA Division II Football Championship 
-DESCRIPTION:Fort Lewis College Football vs NCAA Division II Football Championship \n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7127&amp;sport_id=6
 PRIORITY:3
 END:VEVENT
 END:VCALENDAR
