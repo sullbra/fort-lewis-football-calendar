@@ -8,7 +8,7 @@ X-WR-TIMEZONE:America/Denver
 X-WR-CALDESC:Automatically updated Fort Lewis College football schedule
 BEGIN:VEVENT
 UID:vcal_7118-goskyhawks.com
-DTSTAMP:20261108T175515Z
+DTSTAMP:20261110T194239Z
 DTSTART:20261018T000000Z
 DTEND:20261018T030000Z
 LOCATION:Gunnison\, Colo., Mojo Field at Mountaineer Bowl at The Rady Family Sports Complex 
@@ -19,7 +19,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7119-goskyhawks.com
-DTSTAMP:20261108T175515Z
+DTSTAMP:20261110T194239Z
 DTSTART:20261024T180000Z
 DTEND:20261024T210000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -30,7 +30,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7120-goskyhawks.com
-DTSTAMP:20261108T175515Z
+DTSTAMP:20261110T194239Z
 DTSTART:20261031T190000Z
 DTEND:20261031T220000Z
 LOCATION:Chadron\, Neb., Elliott Field at Don Beebe Stadium
@@ -41,7 +41,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7121-goskyhawks.com
-DTSTAMP:20261108T175515Z
+DTSTAMP:20261110T194239Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -52,9 +52,9 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7122-goskyhawks.com
-DTSTAMP:20261108T175515Z
-DTSTART:20261114T210000Z
-DTEND:20261115T000000Z
+DTSTAMP:20261110T194239Z
+DTSTART:20261114T220000Z
+DTEND:20261115T010000Z
 LOCATION:Alamosa\, Colo., Rex Field
 SUMMARY:Fort Lewis College Football at Adams State University - Clash for the Pass Rivalry Game!
 DESCRIPTION:Fort Lewis College Football at Adams State University - Clash for the Pass Rivalry Game!\nStreaming Video: https://www.rmacnetwork.com/flcskyhawks/\nTickets: https://fan.hudl.com/usa/co/alamosa/organization/22316/adams-state/tickets#%23%23\n
