@@ -7,19 +7,8 @@ X-WR-CALNAME:Fort Lewis Football
 X-WR-TIMEZONE:America/Denver
 X-WR-CALDESC:Automatically updated Fort Lewis College football schedule
 BEGIN:VEVENT
-UID:vcal_7119-goskyhawks.com
-DTSTAMP:20261118T202924Z
-DTSTART:20261024T180000Z
-DTEND:20261024T210000Z
-LOCATION:Durango\, Colo., Ray Dennison Memorial Field
-SUMMARY:[L] Fort Lewis College Football vs CSU Pueblo - Homecoming, White Out Game
-DESCRIPTION:[L] Fort Lewis College Football vs CSU Pueblo - Homecoming, White Out Game\nL 21-28\nStreaming Video: https://rmacnetwork.com/flcskyhawks/\nTickets: https://goskyhawks.com/sports/2023/10/31/ticketing.aspx\n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7119&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
 UID:vcal_7120-goskyhawks.com
-DTSTAMP:20261118T202924Z
+DTSTAMP:20261125T214008Z
 DTSTART:20261031T190000Z
 DTEND:20261031T220000Z
 LOCATION:Chadron\, Neb., Elliott Field at Don Beebe Stadium
@@ -30,7 +19,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7121-goskyhawks.com
-DTSTAMP:20261118T202924Z
+DTSTAMP:20261125T214008Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -41,7 +30,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7122-goskyhawks.com
-DTSTAMP:20261118T202924Z
+DTSTAMP:20261125T214008Z
 DTSTART:20261114T220000Z
 DTEND:20261115T010000Z
 LOCATION:Alamosa\, Colo., Rex Field
