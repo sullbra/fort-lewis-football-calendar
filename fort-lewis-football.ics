@@ -7,19 +7,8 @@ X-WR-CALNAME:Fort Lewis Football
 X-WR-TIMEZONE:America/Denver
 X-WR-CALDESC:Automatically updated Fort Lewis College football schedule
 BEGIN:VEVENT
-UID:vcal_7120-goskyhawks.com
-DTSTAMP:20261125T214008Z
-DTSTART:20261031T190000Z
-DTEND:20261031T220000Z
-LOCATION:Chadron\, Neb., Elliott Field at Don Beebe Stadium
-SUMMARY:[L] Fort Lewis College Football at Chadron State College
-DESCRIPTION:[L] Fort Lewis College Football at Chadron State College\nL 3-34\nStreaming Video: https://www.rmacnetwork.com/flcskyhawks/\nTickets: https://events.hometownticketing.com/boxoffice/chadronstate/L2VtYmVkL2FsbA==\n
-URL:https://goskyhawks.com/calendar.aspx?game_id=7120&amp;sport_id=6
-PRIORITY:3
-END:VEVENT
-BEGIN:VEVENT
 UID:vcal_7121-goskyhawks.com
-DTSTAMP:20261125T214008Z
+DTSTAMP:20261202T104941Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 LOCATION:Durango\, Colo., Ray Dennison Memorial Field
@@ -30,7 +19,7 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:vcal_7122-goskyhawks.com
-DTSTAMP:20261125T214008Z
+DTSTAMP:20261202T104941Z
 DTSTART:20261114T220000Z
 DTEND:20261115T010000Z
 LOCATION:Alamosa\, Colo., Rex Field
